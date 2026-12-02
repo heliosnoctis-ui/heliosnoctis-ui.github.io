@@ -8,6 +8,6 @@ DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Parution annoncée - L’Éclipse de l’âme
 DESCRIPTION:Date annoncée. Disponibilité à vérifier.
-URL:https://helios-noctis.tidysesame4.chatgpt.site/
+URL:https://heliosnoctis-ui.github.io/
 END:VEVENT
 END:VCALENDAR
