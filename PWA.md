@@ -1,6 +1,6 @@
 # L’Éclipse de l’âme : édition installable
 
-Branche de travail : `feat/eclipse-pwa`. Le site en production n’est pas modifié par ce travail. La publication sur GitHub Pages et la fusion vers `main` nécessitent une validation distincte.
+La PWA est intégrée à la branche `main` du site officiel. Les tests historiques ci-dessous concernent la version initiale ; la validation sur le domaine public et sur appareils physiques reste nécessaire.
 
 ## Installation
 
@@ -23,7 +23,7 @@ Le cache porte uniquement sur une liste de ressources publiques du site ; pas d�
 3. Avant mise en ligne, vérifier aussi les commandes d’installation et de désinstallation sur Android, iPhone/iPad (Safari) et ordinateur ; rouvrir l’icône installée en mode Avion après la première visite. Les tests de moteur ou d’émulation ne remplacent pas cette vérification sur de vrais appareils.
 4. Mettre à jour la version du cache dans `sw.js` lorsqu’une ressource de la collection hors ligne est changée. La nouvelle copie prend le relais quand les anciens onglets sont fermés. Une erreur pendant le préchargement ne remplace pas un service worker déjà actif. Ne jamais supprimer des caches qui ne portent pas le préfixe de ce site.
 
-## Résultats avant mise en production
+## Résultats historiques avant mise en production
 
 - Comparaison de tous les fichiers historiques : octets identiques après retrait des seuls points d’intégration de la PWA.
 - Chromium : manifest analysé, audit d’installabilité sans erreur, quatre formats d’icônes, lecture hors ligne en français, anglais et arabe, liens profonds et pages de secours localisées ; refus et retrait du consentement, PDF/vidéo en ligne inchangés, mise à jour et nettoyage sélectif du cache. Test mobile Android simulé.
