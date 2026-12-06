@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://heliosnoctis-ui.github.io/sitemap.xml
+Sitemap: https://heliosnoctis.fr/sitemap.xml
