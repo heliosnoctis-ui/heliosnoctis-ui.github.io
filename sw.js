@@ -2,7 +2,7 @@
 
 // Bump this edition when shipping a new offline reading collection.
 const PREFIX = 'eclipse-ame-reading-';
-const CACHE = PREFIX + '2026-12-04-v1';
+const CACHE = PREFIX + '2026-12-06-domain-v2';
 
 const PAGES = new Set([
   '/', '/en/', '/ar/',
