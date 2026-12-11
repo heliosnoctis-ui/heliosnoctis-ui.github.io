@@ -2,7 +2,7 @@
 
 // Bump this edition when shipping a new offline reading collection.
 const PREFIX = 'eclipse-ame-reading-';
-const CACHE = PREFIX + '2026-12-08-privacy-v5';
+const CACHE = PREFIX + '2026-12-12-nouveautes-v6';
 
 const PAGES = new Set([
   '/', '/en/', '/ar/',
@@ -10,6 +10,7 @@ const PAGES = new Set([
   '/editions/fr/', '/editions/ar/',
   '/en/editions/fr/', '/en/editions/ar/',
   '/ar/editions/fr/', '/ar/editions/ar/',
+  '/nouveautes/', '/en/nouveautes/', '/ar/nouveautes/',
   '/fiche-presse.html', '/mentions-legales.html',
   '/pwa/install-fr.html', '/pwa/install-en.html', '/pwa/install-ar.html',
   '/pwa/offline-fr.html', '/pwa/offline-en.html', '/pwa/offline-ar.html'
