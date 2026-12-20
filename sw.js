@@ -2,7 +2,7 @@
 
 // Bump this edition when shipping a new offline reading collection.
 const PREFIX = 'eclipse-ame-reading-';
-const CACHE = PREFIX + '2026-12-12-nouveautes-v6';
+const CACHE = PREFIX + '2026-12-20-vertige-v7';
 
 const PAGES = new Set([
   '/', '/en/', '/ar/',
@@ -20,7 +20,7 @@ const ASSETS = new Set([
   '/pwa/icons/icon-192.png', '/pwa/icons/icon-512.png',
   '/pwa/icons/icon-maskable-512.png', '/pwa/icons/apple-touch-icon.png',
   '/assets/favicon.svg', '/assets/monogramme.svg', '/assets/logo.svg',
-  '/assets/couverture.webp', '/assets/71ejwrDNoDL._SL1500_.avif',
+  '/assets/couverture.webp', '/assets/couverture-vertige.webp', '/assets/71ejwrDNoDL._SL1500_.avif',
   '/assets/social-paysage.png', '/assets/social-portrait.png'
 ]);
 
