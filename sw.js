@@ -2,7 +2,7 @@
 
 // Bump this edition when shipping a new offline reading collection.
 const PREFIX = 'eclipse-ame-reading-';
-const CACHE = PREFIX + '2026-12-20-vertige-v7';
+const CACHE = PREFIX + '2026-12-24-intime-vertige-v8';
 
 const PAGES = new Set([
   '/', '/en/', '/ar/',
@@ -20,7 +20,7 @@ const ASSETS = new Set([
   '/pwa/icons/icon-192.png', '/pwa/icons/icon-512.png',
   '/pwa/icons/icon-maskable-512.png', '/pwa/icons/apple-touch-icon.png',
   '/assets/favicon.svg', '/assets/monogramme.svg', '/assets/logo.svg',
-  '/assets/couverture.webp', '/assets/couverture-vertige.webp', '/assets/71ejwrDNoDL._SL1500_.avif',
+  '/assets/couverture.webp', '/assets/couverture-intime-vertige.jpg', '/assets/71ejwrDNoDL._SL1500_.avif',
   '/assets/social-paysage.png', '/assets/social-portrait.png'
 ]);
 
@@ -85,7 +85,7 @@ self.addEventListener('fetch', (event) => {
 
   if (request.mode === 'navigate') {
     // Downloads and media keep their original network semantics, even when opened directly.
-    if (/\.(?:pdf|mp4|ics|avif|webp|svg|png|js|css|xml|txt|webmanifest)$/i.test(url.pathname)) return;
+    if (/\.(?:pdf|mp4|ics|avif|webp|jpe?g|svg|png|js|css|xml|txt|webmanifest)$/i.test(url.pathname)) return;
     event.respondWith(networkOrReadingCopy(
       request, readingPath(url.pathname) ?? offlinePath(url.pathname), true
     ));
