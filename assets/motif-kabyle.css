@@ -1,0 +1,14 @@
+/* Hélios Noctis — texture kabyle, original photograph unmodified. */
+:root{--bg:#1a1310;--panel:#211910;--line:#4c3827}
+body{position:relative;isolation:isolate;background-color:var(--bg)}
+body::before{
+ content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
+ background-image:url("motif-kabyle-original.jpg");background-repeat:repeat;
+ background-size:756px 1344px;background-position:top left;
+ filter:grayscale(1) invert(1) contrast(2.15) sepia(1) saturate(.72);
+ mix-blend-mode:screen;opacity:.29;
+}
+header{background:#1a1310f7}
+.hero-bg{background:radial-gradient(ellipse at 75% 40%,#34261bba 0,transparent 58%)}
+@media(max-width:700px){body::before{background-size:680px auto;opacity:.24}}
+@media print{body::before{display:none}}
