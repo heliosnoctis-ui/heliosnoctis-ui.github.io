@@ -2,18 +2,17 @@
 
 // Bump this edition when shipping a new offline reading collection.
 const PREFIX = 'eclipse-ame-reading-';
-const CACHE = PREFIX + '2026-12-26-motif-kabyle-v13';
+const CACHE = PREFIX + '2026-12-26-fr-en-v14';
 
 const PAGES = new Set([
-  '/', '/en/', '/ar/',
-  '/manifeste/', '/en/manifeste/', '/ar/manifeste/',
+  '/', '/en/',
+  '/manifeste/', '/en/manifeste/',
   '/editions/fr/', '/editions/ar/',
   '/en/editions/fr/', '/en/editions/ar/',
-  '/ar/editions/fr/', '/ar/editions/ar/',
-  '/nouveautes/', '/en/nouveautes/', '/ar/nouveautes/',
+  '/nouveautes/', '/en/nouveautes/',
   '/fiche-presse.html', '/mentions-legales.html',
-  '/pwa/install-fr.html', '/pwa/install-en.html', '/pwa/install-ar.html',
-  '/pwa/offline-fr.html', '/pwa/offline-en.html', '/pwa/offline-ar.html'
+  '/pwa/install-fr.html', '/pwa/install-en.html',
+  '/pwa/offline-fr.html', '/pwa/offline-en.html'
 ]);
 const ASSETS = new Set([
   '/manifest.webmanifest', '/pwa/register.js', '/pwa/pages.css',
@@ -54,9 +53,6 @@ function offlinePath(path) {
   if (/^\/(?:en(?:\/|$)|pwa\/(?:install|offline)-en\.html$)/.test(path)) {
     return '/pwa/offline-en.html';
   }
-  if (/^\/(?:ar(?:\/|$)|pwa\/(?:install|offline)-ar\.html$)/.test(path)) {
-    return '/pwa/offline-ar.html';
-  }
   return '/pwa/offline-fr.html';
 }
 
@@ -68,7 +64,7 @@ async function networkOrReadingCopy(request, fallback, isNavigation) {
     const saved = await caches.match(fallback, {cacheName: CACHE});
     if (saved) return saved;
     if (isNavigation) {
-      return new Response('Hors connexion / Offline / غير متصل', {
+      return new Response('Hors connexion / Offline', {
         status: 503,
         headers: {'Content-Type': 'text/plain; charset=utf-8'}
       });
