@@ -2,7 +2,7 @@
 
 // Bump this edition when shipping a new offline reading collection.
 const PREFIX = 'eclipse-ame-reading-';
-const CACHE = PREFIX + '2026-12-26-couverture-arabe-alignee-v12';
+const CACHE = PREFIX + '2026-12-26-motif-kabyle-v13';
 
 const PAGES = new Set([
   '/', '/en/', '/ar/',
@@ -21,7 +21,7 @@ const ASSETS = new Set([
   '/pwa/icons/icon-maskable-512.png', '/pwa/icons/apple-touch-icon.png',
   '/assets/favicon.svg', '/assets/monogramme.svg', '/assets/logo.svg',
   '/assets/couverture.webp', '/assets/couverture-intime-vertige.jpg', '/assets/couverture-kousouf-ar-2027.jpg',
-  '/assets/social-paysage.png', '/assets/social-portrait.png'
+  '/assets/social-paysage.png', '/assets/social-portrait.png', '/assets/motif-kabyle.css', '/assets/motif-kabyle-original.jpg'
 ]);
 
 self.addEventListener('install', (event) => {
